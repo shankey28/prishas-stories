@@ -1,0 +1,26 @@
+{
+  "short_name": "Prisha's Heroines",
+  "name": "Prisha's Heroines: Stories of Courage",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#D0A5FF",
+  "background_color": "#FFF5F9",
+  "orientation": "portrait"
+}
